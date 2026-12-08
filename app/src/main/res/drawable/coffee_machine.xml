@@ -1,0 +1,95 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="230dp"
+    android:viewportWidth="280"
+    android:viewportHeight="230">
+
+    <!-- Maskinens överdel -->
+    <path
+        android:fillColor="#393A35"
+        android:strokeColor="#62615A"
+        android:strokeWidth="1"
+        android:pathData="M68,23 H212 Q221,23 221,32
+                          V62 Q221,71 212,71
+                          H68 Q59,71 59,62
+                          V32 Q59,23 68,23 Z" />
+
+    <!-- Guldlist -->
+    <path
+        android:fillColor="#C8B38B"
+        android:pathData="M65,67 H215 V76 H65 Z" />
+
+    <!-- Vänster och höger sida -->
+    <path
+        android:fillColor="#353631"
+        android:pathData="M68,76 H92 V193 H68 Z
+                          M188,76 H212 V193 H188 Z" />
+
+    <!-- Instrument -->
+    <path
+        android:fillColor="#171817"
+        android:strokeColor="#C8B38B"
+        android:strokeWidth="2"
+        android:pathData="M127,47 A13,13 0,1 0,153 47
+                          A13,13 0,1 0,127 47 Z" />
+
+    <path
+        android:strokeColor="#D3BD93"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M140,47 L145,40" />
+
+    <!-- Indikator -->
+    <path
+        android:fillColor="#66675E"
+        android:pathData="M190,47 A4,4 0,1 0,198 47
+                          A4,4 0,1 0,190 47 Z" />
+
+    <!-- Munstycke -->
+    <path
+        android:fillColor="#6C6C62"
+        android:pathData="M113,76 H167 V86 H113 Z" />
+
+    <path
+        android:fillColor="#C8B38B"
+        android:pathData="M130,86 H150 V94 H130 Z" />
+
+    <!-- Koppens handtag -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D4CCB9"
+        android:strokeWidth="6"
+        android:pathData="M169,144
+                          Q191,140 186,156
+                          Q182,166 166,164" />
+
+    <!-- Kaffekopp -->
+    <path
+        android:fillColor="#E0D9C9"
+        android:strokeColor="#B6A88D"
+        android:strokeWidth="1"
+        android:pathData="M109,138 H171 L163,173
+                          Q140,186 117,173 Z" />
+
+    <!-- Kaffe -->
+    <path
+        android:fillColor="#67462C"
+        android:pathData="M109,138 A31,6 0,1 0,171 138
+                          A31,6 0,1 0,109 138 Z" />
+
+    <!-- Fat -->
+    <path
+        android:fillColor="#B5AB96"
+        android:pathData="M95,181 A45,5 0,1 0,185 181
+                          A45,5 0,1 0,95 181 Z" />
+
+    <!-- Maskinens botten -->
+    <path
+        android:fillColor="#393A35"
+        android:pathData="M54,189 H226 V206 H54 Z" />
+
+    <path
+        android:fillColor="#C8B38B"
+        android:pathData="M60,187 H220 V191 H60 Z" />
+
+</vector>
