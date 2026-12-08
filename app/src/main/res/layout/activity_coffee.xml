@@ -1,0 +1,152 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/coffeeMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101110"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- Navigation -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/backButton"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_back"
+                android:contentDescription="Tillbaka"
+                app:tint="#C8B38B" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="end"
+                android:text="SHELLY HOME"
+                android:textColor="#C8B38B"
+                android:letterSpacing="0.2"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+
+        <!-- Rubrik -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:fontFamily="serif"
+            android:text="Kaffebryggare"
+            android:textColor="#F6F1E7"
+            android:textSize="34sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="En perfekt start på dagen"
+            android:textColor="#92928A"
+            android:textSize="14sp" />
+
+        <!-- Kaffebryggaren -->
+
+        <ImageView
+            android:id="@+id/coffeeMachine"
+            android:layout_width="280dp"
+            android:layout_height="260dp"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/coffee_glow"
+            android:src="@drawable/coffee_machine"
+            android:contentDescription="Kaffebryggare"
+            android:scaleType="fitCenter" />
+
+        <!-- Status -->
+
+        <TextView
+            android:id="@+id/coffeeStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="●  STATUS OKÄND"
+            android:textColor="#A2A29A"
+            android:textSize="12sp"
+            android:letterSpacing="0.1" />
+
+        <!-- Strömknapp -->
+
+        <LinearLayout
+            android:id="@+id/coffeePowerButton"
+            android:layout_width="136dp"
+            android:layout_height="136dp"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/power_button_background"
+            android:stateListAnimator="@animator/button_press"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Starta eller stoppa kaffebryggaren"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/powerIcon"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:src="@drawable/ic_power"
+                app:tint="#C8B38B"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                android:id="@+id/powerText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="STARTA"
+                android:textColor="#C8B38B"
+                android:textSize="14sp"
+                android:letterSpacing="0.15"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/powerHint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Tryck för att starta"
+            android:textColor="#92928A"
+            android:textSize="13sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="36dp"
+            android:background="#34352F" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="COFFEE CONTROL  /  SHELLY"
+            android:textColor="#92928A"
+            android:textSize="10sp"
+            android:letterSpacing="0.2" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F5F9"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:text="Shelly Client"
+                android:textColor="#64748B"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Motorvärmare"
+                android:textColor="#0F172A"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/coffeeButton"
+                android:layout_width="wrap_content"
+                android:layout_height="56dp"
+                android:text="Kaffekokare"
+                android:textAllCaps="false"
+                android:textColor="#64748B"
+                app:backgroundTint="#FFFFFF"
+                app:cornerRadius="12dp"
+                app:icon="@drawable/ic_coffee"
+                app:iconSize="24dp"
+                app:iconTint="#64748B"
+                app:iconGravity="textStart"
+                app:iconPadding="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_background"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Schemalägg motorvärmare"
+                    android:textColor="#0F172A"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <!-- Drifttid -->
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:text="Drifttid"
+                    android:textColor="#0F172A"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Hur länge ska motorvärmaren vara på?"
+                    android:textColor="#64748B"
+                    android:textSize="14sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/inputTimer"
+                        android:layout_width="0dp"
+                        android:layout_height="56dp"
+                        android:layout_weight="1"
+                        android:inputType="number"
+                        android:hint="Antal minuter"
+                        android:text="60"
+                        android:textColor="#0F172A" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:text="Sekunder"
+                        android:textColor="#64748B" />
+
+                </LinearLayout>
+
+                <!-- Snabbval -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"/>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="20dp"
+                    android:background="#E2E8F0" />
+
+                <!-- Starttid -->
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Starttid"
+                    android:textColor="#0F172A"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/startDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="8dp"
+                    android:backgroundTint="#F1F5F9"
+                    android:text="Välj datum"
+                    android:textAllCaps="false"
+                    android:textColor="#0F172A"
+                    android:textSize="18sp" />
+
+                <Button
+                    android:id="@+id/startTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="4dp"
+                    android:backgroundTint="#F1F5F9"
+                    android:text="06:00"
+                    android:textColor="#0F172A"
+                    android:textSize="22sp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="20dp"
+                    android:background="#E2E8F0" />
+
+                <!-- Veckodagar -->
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Veckodagar"
+                    android:textColor="#0F172A"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="16dp"
+                    android:text="Välj vilka dagar motorvärmaren ska starta."
+                    android:textColor="#64748B"
+                    android:textSize="14sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <ToggleButton
+                        android:id="@+id/monday"
+                        style="@style/DayButton"
+                        android:textOn="M"
+                        android:textOff="M"
+                        android:checked="true"
+                        android:contentDescription="Måndag" />
+
+                    <ToggleButton
+                        android:id="@+id/tuesday"
+                        style="@style/DayButton"
+                        android:textOn="T"
+                        android:textOff="T"
+                        android:checked="true"
+                        android:contentDescription="Tisdag" />
+
+                    <ToggleButton
+                        android:id="@+id/wednesday"
+                        style="@style/DayButton"
+                        android:textOn="O"
+                        android:textOff="O"
+                        android:checked="true"
+                        android:contentDescription="Onsdag" />
+
+                    <ToggleButton
+                        android:id="@+id/thursday"
+                        style="@style/DayButton"
+                        android:textOn="T"
+                        android:textOff="T"
+                        android:checked="true"
+                        android:contentDescription="Torsdag" />
+
+                    <ToggleButton
+                        android:id="@+id/friday"
+                        style="@style/DayButton"
+                        android:textOn="F"
+                        android:textOff="F"
+                        android:checked="true"
+                        android:contentDescription="Fredag" />
+
+                    <ToggleButton
+                        android:id="@+id/saturday"
+                        style="@style/DayButton"
+                        android:textOn="L"
+                        android:textOff="L"
+                        android:contentDescription="Lördag" />
+
+                    <ToggleButton
+                        android:id="@+id/sunday"
+                        style="@style/DayButton"
+                        android:textOn="S"
+                        android:textOff="S"
+                        android:contentDescription="Söndag" />
+
+                </LinearLayout>
+
+                <!-- Snabbval för dagar -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal"/>
+
+                <!-- Spara schema -->
+
+                <Button
+                    android:id="@+id/button"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="24dp"
+                    android:backgroundTint="#2563EB"
+                    android:text="Spara schema"
+                    android:textAllCaps="false"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
